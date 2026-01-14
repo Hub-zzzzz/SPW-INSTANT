@@ -1,0 +1,13 @@
+-- تشغيل السكريبت الأول (Instant Steal) في مسار منفصل
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/GWmnj6ui"))()
+    end)
+end)
+
+-- تشغيل السكريبت الثاني (Pastefy Script) في مسار منفصل
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/5ed222f4b65c87100cd365ecf7682357b75f9e6b4da4463fe98acaeda9ec8cb2/download"))()
+    end)
+end)
